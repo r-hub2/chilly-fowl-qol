@@ -20,6 +20,6 @@ Suggests: tinytest (>= 1.4.3)
 Config/tinytest/edition: 1
 Config/Needs/website: rmarkdown
 NeedsCompilation: no
-Packaged: 2026-05-16 09:08:33 UTC; User
+Packaged: 2026-05-16 18:04:24 UTC; User
 Author: Tim Siebenmorgen [aut, cre, cph]
 Maintainer: Tim Siebenmorgen <qol_package@proton.me>
